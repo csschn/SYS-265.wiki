@@ -29,3 +29,17 @@
 
 ## Lab
 * SNMP Agents
+* Check DNS records if having issues with resolving hostname
+* can install snmp service/tools through server manager "add roles and features"
+* "sudo yum instal net-snmp-utils net-snmp" to install snmp on centos
+
+### tcpdump
+* may have to download first
+* check dns if not downloading 
+* many different command options, found on https://www.tcpdump.org/manpages/tcpdump.1.html 
+
+### Allowing Service through a firewall
+* "sudo firewall-cmd --zone=public --add-service=snmpd --permanent" to allow snmp service through firewall
+
+### SNMP Syntax
+* "snmpwalk -Os -c SYS265 -v2c web01-connor system" to get system info using snmp
